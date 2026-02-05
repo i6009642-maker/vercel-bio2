@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zcfen • Bio</title>
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg, #000000, #001122, #000000);
+            background-size: 300% 300%;
+            animation: bgMove 12s infinite alternate;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        @keyframes bgMove {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 100%; }
+        }
+
+        /* SCROLLING BANNER */
+        .banner {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            box-shadow: 0 0 25px #00eaff;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 10px 0;
+        }
+
+        .banner span {
+            display: inline-block;
+            padding-left: 100%;
+            font-size: 1.3rem;
+            animation: scrollText 12s linear infinite;
+            text-shadow: 0 0 20px #00eaff;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 35px #00eaff;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            opacity: 0.85;
+            text-shadow: 0 0 25px #00aaff;
+        }
+
+        /* PROFILE PIC */
+        .pfp {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            margin-top: 20px;
+            border: 4px solid #00e1ff;
+            box-shadow: 0 0 45px #00e1ff, 0 0 25px #00aaff;
+            object-fit: cover;
+        }
+
+        .card {
+            width: 90%;
+            max-width: 550px;
+            margin: 40px auto;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            padding: 30px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 40px rgba(0, 200, 255, 0.5);
+            transition: 0.25s;
+        }
+
+        .card:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 55px rgba(0, 230, 255, 0.8);
+        }
+
+        .tag {
+            margin: 10px 0;
+            padding: 14px;
+            background: #111;
+            border-radius: 10px;
+            font-size: 1.15rem;
+            box-shadow: 0 0 25px rgba(0, 210, 255, 0.45);
+        }
+
+        /* ICON BUTTONS */
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+
+            padding: 14px;
+            margin: 12px 0;
+            background: #00c8ff;
+            color: black;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+            box-shadow: 0 0 35px #00c8ff;
+            transition: 0.3s;
+        }
+
+        .btn i {
+            font-size: 1.3rem;
+        }
+
+        .btn:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 55px #00eaff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <span>Welcome to Zcfen's Website ★ Developer • APK Method • Creator ★</span>
+    </div>
+
+    <header>
+        <img src="data:image/jpeg;base64,/9j/4QAiRXhpZgAATU0AKgAAAAgAAQESAAMAAAABAAEAAAAAAAD/7QA4UGhvdG9...19QUk9GSUxFAAEBAAACGAAAAAAEMAAAbW50clJHQiBYWVogAAAAAAAAAAAAAAAA"
+             class="pfp">
+
+        <h1>Zcfen</h1>
+        <h2>Developer • Creator</h2>
+    </header>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <div class="tag">C++ • C# • Python • JavaScript</div>
+        <div class="tag">APK Method</div>
+        <div class="tag">Game Maker</div>
+    </div>
+
+    <div class="card">
+        <h2>Links</h2>
+
+        <!-- DISCORD BUTTON WITH REAL LINK -->
+        <a class="btn" href="https://discord.gg/K8ZUjwaGN" target="_blank">
+            <i class="fa-brands fa-discord"></i> Discord Server
+        </a>
+
+        <a class="btn" href="#">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+
+        <a class="btn" href="#">
+            <i class="fa-solid fa-link"></i> Other Projects
+        </a>
+    </div>
+
+</body>
+</html>
